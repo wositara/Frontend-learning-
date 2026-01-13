@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .magazine{
+            columns:3 250px;
+            column-gap: 40px;
+            column-rule: 1px solid rgb(1, 1, 1);
+            padding: 20px;
+            max-width: 900px;
+            margin: 0 auto;
+            font-family: 'Georgia', serif;
+            line-height: 1.6;
+        }
+
+        /* 主标题跨所有列 */
+        .main-title {
+            column-span: all;
+            text-align: center;
+            font-size: 2.5em;
+            margin: 20px 0.3px;
+            color: rgb(50, 50, 50);
+            border-bottom: 3px double red;
+            padding-bottom: 15px;
+        }
+
+        /* 章节标题跨列 */
+        .section-title {
+            column-span: all;
+            font-size: 1.8em;
+            color: rgb(155, 128, 236);
+            margin: 25px 0 15px;
+            padding-left: 10px;
+            border-left: 4px solid peru;
+        }
+
+        /* 子标题不跨列 */
+        .sub-title {
+            column-span: none;
+            background: #f8f9fa;
+            padding: 8px 12px;
+            border-radius: 4px;
+            margin: 15px 0 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="magazine">
+        <h1 class="main-title">政治理论</h1>
+
+        <h2 class="section-title">第一章：毛泽东思想</h1>
+        <p>毛泽东思想是中国共产党集体智慧的结晶，是马克思列宁主义在中国的运用和发展，是被实践证明了的关于中国革命和建设的正确的理论原则和经验总结</p>
+
+        <h3 class="sub-title">一、新民主主义革命理论</h3>
+        <h3 class="sub-title">二、社会主义革命和建设理论</h3>
+        <h3 class="sub-title">三、活的灵魂</h3>
+        <h3 class="sub-title">四、历史地位</h3>
+
+
+        <h2 class="section-title">第二章：“邓小平理论”</h1>
+        <p>邓小平理论是马克思列宁主义的基本原理同当代中国实践和时代特征相结合的产物，是毛泽东思想在新的历史条件下的继承和发展，是马克思主义在中国发展的新阶段，是当代中国的马克思主义，是中国共产党集体智慧的结晶。</p>
+       
+        <h3 class="sub-title">一、核心内容</h3>
+        <h3 class="sub-title">二、改革开放理论</h3>
+        <h3 class="sub-title">三、发展战略</h3>
+        <h3 class="sub-title">四、政治保证</h3>
+
+    </div>
+
+</body>
+</html>

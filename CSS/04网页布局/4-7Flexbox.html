@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            display: flex;
+            border: 2px solid rgb(230, 118, 43);
+            margin: 20px;
+            padding: 10px;
+            min-height: 200px;
+        }
+
+        .item {
+            background-color: rgb(167, 101, 197);
+            color: wheat;
+            margin: 5px;
+            padding: 10px;
+            text-align: center;
+        }
+
+        .flex-direction-row {
+            flex-direction: row;
+        }
+
+        .flex-direction-column{
+            flex-direction: column;
+        }
+
+        .justify-content-center {
+            justify-content: center;
+        }
+
+        .justify-content-space-between{
+            justify-content: space-between;
+        }
+
+        .align-items-center {
+            align-items: center;
+        }
+
+        .flex-wrap {
+            flex-wrap: wrap;
+        }
+
+        .flex-grow .item:nth-child(1) {
+            flex-grow: 1;
+        }
+
+        .flex-grow .item:nth-child(2) {
+            flex-grow: 2;
+        }
+    </style>;
+       
+</head>
+<body>
+    <h2>Flexbox布局</h2>
+
+    <h3>flex-direction-row</h3>
+    <div class="container flex-direction-row">
+        <div class="item">Sitara</div>
+        <div class="item">Sitara</div>
+        <div class="item">Sitara</div>
+    </div>
+
+    <h3>flex-direction-column</h3>
+    <div class="container flex-direction-column">
+        <div class="item">坚持社会主义道路</div>
+        <div class="item">坚持人民民主专政</div>
+        <div class="item">坚持共产党的领导</div>
+        <div class="item">坚持马克思列宁主义、毛泽东思想</div>
+    </div>
+
+    <h3>justify-content-center</h3>
+    <div class="container justify-content-center">
+        <div class="item">三大法宝：</div>
+        <div class="item">统一战线</div>
+        <div class="item">武装斗争</div>
+        <div class="item">党的建设</div>
+    </div>
+
+    <h3>justify-content-space-between</h3>
+    <div class="container justify-content-space-between">
+        <div class="item">“三个代表”重要思想</div>
+        <div class="item">立党之本</div>
+        <div class="item">执政之基</div>
+        <div class="item">力量之源</div>
+    </div>
+
+    <h3>align-items-center</h3>
+    <div class="container align-items-center">
+        <div class="item">解放思想</div>
+        <div class="item">实事求是</div>
+        <div class="item">与时俱进</div>
+    </div>
+
+    <h3>flex-wrap</h3>
+    <div class="container flex-wrap">
+        <div class="item">科学发展观</div>
+        <div class="item">第一要义是发展</div>
+        <div class="item">核心是以人为本</div>
+        <div class="item">全面协调可持续</div>
+        <div class="item">统筹兼顾</div>
+    </div>
+
+    <h3>flex-grow</h3>
+    <div class="container flex-grow">
+        <div class="item">坚持走和平发展道路</div>
+        <div class="item">奉行互利共赢的开放战略</div>
+        <div class="item">推动建设持久和平、共同繁荣的和谐世界</div>
+    </div>
+
+
+</body>
+</html>

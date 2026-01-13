@@ -1,0 +1,12 @@
+ body {
+    background-color: rgb(244, 129, 255);
+    font-size: 40px;
+}
+p {
+  color: aquamarine;
+  text-indent: 1em;
+  text-align: justify;
+  line-height: 150%;
+  font-family: "隶书";
+  font-size: 28px;
+}

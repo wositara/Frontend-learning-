@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            position: relative;
+            border: 2px solid #a37373;
+            height: 300px;
+            margin: 20px;
+        }
+
+        .box{
+            width: 100px;
+            height: 100px;
+            color: rgb(0, 0, 0);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .static{
+            position: static;
+            background-color: rgb(225, 113, 113);
+        }
+
+        .relative{
+            position: relative;
+            background-color: aqua;
+            top: 20px;
+            left: 20px;
+        }
+
+        .absolate {
+            position: absolute;
+            background-color: blue;
+            top: 50px;
+            right: 50px;
+        }
+
+        .fixed{
+            position: fixed;
+            background-color: rgb(255, 140, 0);
+            bottom: 20px;
+            right: 20px;
+        }
+
+        .sticky{
+            position: sticky;
+            background-color: chartreuse;
+            top: 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>SITARA</h1>
+    <div class="container">
+        <div class="box static">static</div>
+        <div class="box relative">relative</div>
+        <div class="box absolate">absolate</div>
+    </div>
+    <div class="box fixed">fixed</div>
+
+    <div style="height: 1000px;">
+        <div class="box sticky">sticky</div>
+        <p>滚动页面查看效果</p>
+    </div>
+</body>
+</html>

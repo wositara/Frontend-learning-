@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* 弹跳动画 */
+        @keyframes bounce{
+            0%, 100% {transform: translateY(0);}
+            50%{transform: translateY(-30px);}
+        }
+
+        /* 淡入淡出 */
+        @keyframes fadeInOut{
+            0% { opacity: 0; }
+            50% { opacity: 1; }
+            100% { opacity: 0; }
+        }
+        
+        /* 旋转加载动画 */
+        @keyframes spin {
+            from {transform: rotate(0deg);}
+            to{transform: rotate(360deg);}
+        }
+
+        .loader {
+            width: 50px;
+            height: 50px;
+            border: 5px solid red;
+            border-top:5px solid plum;
+            border-radius: 50%;
+            animation: spin 2s linear infinite;
+            margin: 20px;
+        }
+        
+        /* 创建进度条动画 */
+        .progress-bar {
+            width: 300px;
+            height: 20px;
+            background:#98eba2;
+            border-radius: 10px;
+            overflow: hidden;
+            margin: 20px;
+        }
+
+        .progress {
+            width: 0%;
+            height: 100%;
+            background: linear-gradient(90deg, blueviolet, bisque);
+            animation: loading 3s ease-in-out infinite;
+        }
+
+        @keyframes loading {
+            0% {width: 0%;}
+            50% {width: 100%;}
+            100% {width: 0%;}
+        }
+    </style>
+</head>
+<body>
+    <div class="loader"></div>
+    <div class="progress-bar">
+        <div class="progress"></div>
+    </div>
+    </div>
+</body>
+</html>

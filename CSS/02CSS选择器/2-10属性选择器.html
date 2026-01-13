@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /*存在type属性*/
+        input[type="text"] {
+            border: 1px solid #ff1212;
+            padding: 4px;
+        }
+
+        /*href包含"example.com"*/
+        a[href*="example.com"] {
+            color: rgb(255, 153, 0);
+        }
+
+        /*alt属性包含单词“logo”*/
+        img[alt~="logo"] {
+            border-radius: 50%;
+            border: 2px solid gold;
+        }
+
+        /*以“data-”开头的属性*/
+        [data-role="button"] {
+            background: rgb(254, 119, 119);
+            padding: 5px 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <input type="text" placeholder="文本输入框">
+    <input type="email" placeholder="邮箱"><br><br>
+
+    <a href="https://www.bilibili.com/">bilibili</a><br>
+    <a href="https://github.com/">GitHub</a><br><br>
+
+    <img src="https://via.placeholder.com/40"alt="site logo"width="40"height="40">
+    <img src="https://via.placeholder.com/40"alt="banner"width="40"height="40"><br><br>
+
+    <span data-role="button">模拟按钮</span>
+</body>
+</html>

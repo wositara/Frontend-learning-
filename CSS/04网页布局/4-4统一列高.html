@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<style>
+.newspaper {
+  columns: 4 150px;
+  column-gap: 20px;
+  column-rule: 1px solid #ccc;
+  
+  /* 设置固定高度以实现平衡 */
+  height: 500px;
+  column-fill: balance;
+  
+  padding: 20px;
+  background: #fff;
+  border: 1px solid #ddd;
+  margin: 20px 0;
+}
+
+/* 如果没有足够高度平衡，可以这样处理 */
+.article-container {
+  break-inside: avoid-column;  /* 防止内容被分割 */
+  margin-bottom: 15px;
+  padding: 10px;
+  background: #f9f9f9;
+  border-radius: 5px;
+}
+</style>
+</head>
+<body>
+  <div class="newspaper">
+    <div class="article-container">
+      <h4>新闻标题1</h4>
+      <p>这里是新闻内容...</p>
+    </div>
+    <div class="article-container">
+      <h4>新闻标题2</h4>
+      <p>这里是另一条新闻...</p>
+    </div>
+    <!-- 更多新闻项 -->
+  </div>
+</body>
+</html>

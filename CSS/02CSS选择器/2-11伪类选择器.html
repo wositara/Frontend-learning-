@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        /* 链接状态 */
+        a:link {color: rgb(129, 0, 249);}
+        a:visited {color: rgb(247, 32, 8);}
+        a:hover {text-decoration: underline;color: rgb(149, 255, 0);}
+        a:active {color: rgb(87, 92, 19);}
+
+        /* 表单状态 */
+        input:focus {
+            outline: 2px solid blue;
+        }
+
+        input:required {
+            border: 2px solid rgb(30, 32, 25);
+        }
+
+        input:disabled {
+            background-color: #8d6f6f;
+        }
+
+        /* 结构伪装 */
+        li:last-child {
+            color: rgb(154, 241, 23);
+        }
+        li:nth-child(odd) {
+            background-color: rgb(255, 202, 165);
+        }
+
+        p:empty::before {
+            content: "[空段落]";
+            color: rgb(192, 192, 192);
+        }
+    </style>
+</head>
+<body>
+    <a href="#">悬停，点击试试</a><br><br>
+
+    <input type="text"required placeholder="必填"><br><br>
+    <input type="text"disabled value="禁用"><br><br>
+    <input type="text"placeholder="聚焦时有蓝框"><br><br>
+
+    <ul>
+        <li>11111</li>
+        <li>22222</li>
+        <li>33333</li>
+        <li>44444</li>
+    </ul>
+
+    <p></p><!-- 空段落 -->
+    <p>非空段落</p>
+</body>
+</html>

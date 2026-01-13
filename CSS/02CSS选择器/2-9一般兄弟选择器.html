@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        input:checked ~ label {
+            color: blueviolet;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <input type="checkbox" id="toggle">
+    <label for="toggle">勾选后此标签变绿</label>
+    <label>另一个兄弟label也会变紫</label>
+    <p>不受影响</p>
+</body>
+</html>

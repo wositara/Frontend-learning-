@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            position: relative;
+            height: 200px;
+            margin: 20px;
+        }
+
+        .box {
+            position: absolute;
+            width: 100px;
+            height: 100px;
+            color: aliceblue;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0.8;
+        }
+
+        .box1{
+            background-color: brown;
+            top: 20px;
+            left: 20px;
+            z-index: 1;
+        }
+
+        .box2{
+            background-color: rgb(232, 132, 0);
+            top: 50px;
+            left: 50px;
+            z-index: 2;
+        }
+
+        .box3{
+            background-color: chartreuse;
+            top: 80px;
+            left: 80px;
+            z-index: 3;
+        }
+    </style>
+    
+    
+</head>
+<body>
+    <div class="container">
+        <div class="box box1">z-index:1</div>
+        <div class="box box2">z-index:2</div>
+        <div class="box box3">z-index:3</div>
+    </div>
+
+    <button onclick="ChangeZIndex()">改变z-index</button>
+
+<script>
+    function ChangeZIndex() {
+        const box1 = document.querySelector('.box1');
+        const box2 = document.querySelector('.box2');
+        const box3 = document.querySelector('.box3');
+
+        const temp = box1.style.zIndex;
+        box1.style.zIndex = box3.style.zIndex;
+        box3.style.zIndex = box2.style.zIndex;
+        box2.style.zIndex = temp || box2.style.zIndex;
+    }
+</script>
+</body>
+</html>

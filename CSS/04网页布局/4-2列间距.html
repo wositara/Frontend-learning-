@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .article {
+            columns: 3 200px;
+
+            /* 设置列间距 */
+            column-gap: 50px;
+
+            /* 设置分隔线 */
+            column-rule-width: 3px;
+            column-rule-style: dashed;
+            column-rule-color:#4CAF50;
+
+            /* 简写：width style color */
+            column-rule: 2px dotted #3498db;
+
+            padding: 20px;
+            background: rgb(255, 255, 255);
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .article h2 {
+            column-span: all;/* 标题跨所有列 */
+            text-align: center;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <div class="article">
+        <h2>SITARA</h2>
+        <P>ASDFGHJK</P>
+    </div>
+</body>
+</html>

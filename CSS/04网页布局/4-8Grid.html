@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Grid 布局</title>
+    <style>
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-gap: 10px;
+            padding: 10px;
+            border: 2px solid rebeccapurple;
+            margin: 20px;
+        }
+
+        .grid-item {
+            background-color: rgb(234, 246, 9);
+            color: rgb(39, 37, 32);
+            padding: 20px;
+            text-align: center;
+        }
+
+        .grid-template-areas {
+            display: grid;
+            grid-template-areas: 
+                'header header header'
+                'sidebar main main'
+                'footer footer footer';
+            grid-gap: 10px;
+            padding: 10px;
+            border: 2px solid purple;
+            margin: 20px;
+        }
+
+        .header { grid-area: header; background-color: blueviolet; }
+        .sidebar { grid-area: sidebar; background-color: brown; }
+        .main { grid-area: main; background-color: chartreuse; }
+        .footer { grid-area: footer; background-color: cornflowerblue; }
+
+        .responsive-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            grid-gap: 10px;
+            padding: 10px;
+            border: 1px solid red;
+            margin: 10px;
+        }
+
+        /* 为响应式网格中的项目添加样式 */
+        .responsive-grid .grid-item {
+            background-color: rgb(234, 246, 9);
+            color: rgb(39, 37, 32);
+            padding: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h2>Grid布局</h2>
+    <h3>基本网络布局</h3>
+    <div class="grid-container">
+        <div class="grid-item">坚持党对一切的领导</div>
+        <div class="grid-item">坚持以人民为中心</div>
+        <div class="grid-item">进程全面深化改革</div>
+        <div class="grid-item">坚持新发展理念</div>
+        <div class="grid-item">坚持人民当家作主</div>
+        <div class="grid-item">坚持全面依法治国</div>
+    </div>
+
+    <h3>网络模板区域</h3>
+    <div class="grid-template-areas">
+        <div class="header">人民至上</div>
+        <div class="sidebar">问题导向</div>
+        <div class="main">守正创新</div>
+        <div class="footer">自信自立</div>
+    </div>
+
+    <h3>响应式网络</h3>
+    <div class="responsive-grid">
+        <div class="grid-item">坚持社会主义核心价值体系</div>
+        <div class="grid-item">在发展中保障和改善民生</div>
+        <div class="grid-item">人与自然和谐共生</div>
+        <div class="grid-item">总体国家安全观</div>
+        <div class="grid-item">党对人民军队的绝对领导</div>
+        <div class="grid-item">一国两制和推进祖国统一</div>
+        <div class="grid-item">构建人类命运共同体</div>
+        <div class="grid-item">全面从严治党</div>
+    </div>
+</body>
+</html>

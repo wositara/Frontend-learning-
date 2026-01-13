@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        box{
+            width: 100px;
+            height: 100px;
+            background: blue;
+            transition: all 0.5s ease;
+            margin: 20px;
+        }
+
+        box:hover {
+            width: 200px;
+            background: red;
+            transform: rotate(45deg);
+            border-radius: 50%;
+        }
+
+        button{
+            padding: 10px 20px;
+            background: #ea8787;
+            color: rgb(119, 255, 0);
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background 0.3s, transform 0.2s;
+        }
+
+        button:hover{
+            background: #fb2020;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(152, 3, 251, 0.2);
+        }
+    </style>
+</head>
+<body>
+    <div class="box"></div>
+    <button class="button">悬停</button>
+</body>
+</html>

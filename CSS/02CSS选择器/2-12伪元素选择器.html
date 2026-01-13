@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* 首字母放大 */
+        p::first-letter {
+            font-size: 2em;/* 字体大小为默认的 2 倍 */
+            font-weight: bold;
+            color: rgb(168, 83, 234);
+        }
+
+        /* 自动添加引号 */
+        .quote::before {
+            content: "“";/* 在内容前插入左引号 */
+            font-size: 24px;
+            color: rgb(226, 56, 56);
+        }
+
+        .quote::after {
+            content: "”";
+            font-size: 24px;
+            color: rgb(0, 255, 26);
+        }
+        /* 给所有带有 class="quote" 的元素，在内容前后自动插入中文引号 */
+
+        /* 首行加粗 */
+        p::first-line {
+            font-weight: bold;
+        }
+
+        /* 自定义选中文本样式 */
+        ::selection {
+            background-color: rgb(255, 30, 30);/* 选中区域背景色 */
+            color: black;
+        }
+    </style>
+</head>
+<body>
+    <p>广东建设职业技术学院</p>
+
+    <p class="quote">广东建设职业技术学院</p>
+
+    <p>试着选中这段文字，看看选中区域的样式</p>
+</body>
+</html>
